@@ -56,5 +56,5 @@ Replays are also the cheapest way to tune staging offsets and contact parameters
 - **Optimising replay success** instead of fitting the measured quantity.
 - **Treating "holds" in the log as grasps:** policies pause the gripper while hovering. Require proximity to the object
   and a sustained stall, and confirm on the video.
-- **Replaying from FMS or random layouts** instead of the real ones.
+- **Replaying from sampled or random layouts** instead of the real ones.
 - **Reading a constant offset as contact noise.**
